@@ -1,0 +1,10 @@
+flask
+requests
+opencv-python
+torch
+torchvision
+numpy
+ultralytics
+# using local tracker implementation in laptop/vision/tracker.py (no external SORT package required)
+tqdm
+seaborn

@@ -1,0 +1,16 @@
+[Unit]
+Description=Pl consolidated daemon
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/pl
+ExecStart=/usr/bin/env python3 /home/pi/pl/pi/daemon.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/home/pi/pl/logs/daemon.log
+StandardError=append:/home/pi/pl/logs/daemon.log
+
+[Install]
+WantedBy=multi-user.target
